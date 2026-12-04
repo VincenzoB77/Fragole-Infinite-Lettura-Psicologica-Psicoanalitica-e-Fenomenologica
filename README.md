@@ -79,3 +79,9 @@ Merleau-Ponty, M. (1964). Il visibile e l’invisibile (Le Visible et l’invisi
  
 
 © Vincenzo Bumbalo 2026 – All rights reserved.
+
+Questo studio propone un'analisi psicologica, psicoanalitica e fenomenologica della canzone *Fragole Infinite* di Alberto Fortis, interpretandola come una rappresentazione simbolica dell'elaborazione del lutto e della continuità affettiva. Attraverso una lettura interdisciplinare, il lavoro esplora il significato della memoria, dell'assenza, della presenza interiorizzata e della trasformazione dell'esperienza della perdita.
+
+La prospettiva psicologica richiama le teorie contemporanee dei *Continuing Bonds*, evidenziando come il legame affettivo con la persona perduta possa continuare a esistere sotto nuove forme. L'analisi psicoanalitica approfondisce i processi di introiezione, riparazione e conservazione dell'oggetto amato, mentre la prospettiva fenomenologica esamina la trasformazione della temporalità vissuta, della presenza e dell'intersoggettività nell'esperienza del lutto.
+
+Più che una semplice analisi musicale, questo lavoro utilizza il testo di *Fragole Infinite* come punto di partenza per una riflessione più ampia sulla memoria, sulla continuità dei legami affettivi e sulla capacità dell'essere umano di trasformare la perdita in significato, presenza interiore e crescita personale.
